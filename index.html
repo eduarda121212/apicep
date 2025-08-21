@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Endereço Fácil</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 500px; margin: auto; padding: 20px; }
+    label { display: block; margin-top: 10px; }
+    input { width: 100%; padding: 8px; margin-top: 5px; }
+    button { margin-top: 15px; padding: 10px 20px; }
+    .erro { color: red; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <h1>Meu Endereço Fácil</h1>
+
+  <label for="cep">CEP:</label>
+  <input type="text" id="cep" placeholder="Digite o CEP" maxlength="9">
+
+  <button onclick="buscarEndereco()">Buscar Endereço</button>
+
+  <label for="rua">Rua:</label>
+  <input type="text" id="rua" readonly>
+
+  <label for="bairro">Bairro:</label>
+  <input type="text" id="bairro" readonly>
+
+  <label for="cidade">Cidade:</label>
+  <input type="text" id="cidade" readonly>
+
+  <label for="estado">Estado:</label>
+  <input type="text" id="estado" readonly>
+
+  <div class="erro" id="erro"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
